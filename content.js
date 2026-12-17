@@ -39,6 +39,7 @@ const TEXT = {
     "ui.project": "Projet", "ui.next": "Page suivante", "ui.backHome": "Retour à l’accueil",
     "ui.discover": "Découvrir", "ui.video": "Vidéo", "ui.swipe": "Faites glisser →",
     "nav.about": "À propos", "nav.contact": "Contact", "about.title": "À propos <em>de moi</em>", "ui.top": "Haut de page", "ui.projects": "Projets <em>phares</em>", "ui.also": "Et aussi", "ui.menu": "Menu",
+    "seek.c1": "Relation client & commerce", "seek.c2t": "Développement", "seek.c2": "commercial", "seek.c3": "business", "seek.months": "mois", "ui.visit": "Visiter le site",
     "ui.missions": "Missions", "ui.keypoints": "Points clés", "ui.skills": "Compétences mobilisées"
   },
 
@@ -76,6 +77,7 @@ const TEXT = {
     "ui.project": "Project", "ui.next": "Next page", "ui.backHome": "Back to home",
     "ui.discover": "Discover", "ui.video": "Video", "ui.swipe": "Swipe →",
     "nav.about": "About", "nav.contact": "Contact", "about.title": "Get to <em>know me</em>", "ui.top": "Back to top", "ui.projects": "Key <em>projects</em>", "ui.also": "Also", "ui.menu": "Menu",
+    "seek.c1": "Customer relations & sales", "seek.c2t": "Business", "seek.c2": "development", "seek.c3": "business", "seek.months": "months", "ui.visit": "Visit the website",
     "ui.missions": "Responsibilities", "ui.keypoints": "Key points", "ui.skills": "Skills used"
   },
 
@@ -113,6 +115,7 @@ const TEXT = {
     "ui.project": "Proyecto", "ui.next": "Página siguiente", "ui.backHome": "Volver al inicio",
     "ui.discover": "Descubrir", "ui.video": "Vídeo", "ui.swipe": "Desliza →",
     "nav.about": "Sobre mí", "nav.contact": "Contacto", "about.title": "Sobre <em>mí</em>", "ui.top": "Volver arriba", "ui.projects": "Proyectos <em>destacados</em>", "ui.also": "Y también", "ui.menu": "Menú",
+    "seek.c1": "Relación cliente y comercio", "seek.c2t": "Desarrollo", "seek.c2": "comercial", "seek.c3": "business", "seek.months": "meses", "ui.visit": "Visitar la web",
     "ui.missions": "Misiones", "ui.keypoints": "Puntos clave", "ui.skills": "Competencias aplicadas"
   }
 };
@@ -178,7 +181,7 @@ const SECTIONS = {
   academic: [
     {
       date: { fr: "Depuis sept. 2026", en: "Since Sept. 2026", es: "Desde sept. 2026" },
-      org: "IAE Clermont Auvergne",
+      org: "IAE Clermont Auvergne", link: "https://iae.uca.fr",
       logos: [{ src: "logos/iae.png", h: 26 }],
       title: { fr: "Master Direction Commerciale & International Business", en: "Master’s in Sales Management & International Business", es: "Máster en Dirección Comercial y Negocios Internacionales" },
       text: { fr: "Master 1 Marketing-Vente, parcours Direction Commerciale & International Business.", en: "First year of a Master’s in Marketing & Sales, Sales Management & International Business track.", es: "Primer año de Máster en Marketing y Ventas, itinerario Dirección Comercial y Negocios Internacionales." },
@@ -186,7 +189,7 @@ const SECTIONS = {
     },
     {
       date: { fr: "Janv. – mai 2025", en: "Jan. – May 2025", es: "Ene. – mayo 2025" },
-      org: "University of Oklahoma — Price College of Business",
+      org: "University of Oklahoma — Price College of Business", link: "https://www.ou.edu",
       logos: [{ src: "logos/oklahoma.svg", h: 54 }],
       title: { fr: "Semestre universitaire aux États-Unis", en: "Study semester in the United States", es: "Semestre universitario en Estados Unidos" },
       text: { fr: "Immersion complète sur un campus américain à Norman (Oklahoma) : cours en anglais, vie de campus et ouverture internationale.", en: "Full immersion on an American campus in Norman, Oklahoma: classes in English, campus life and an international outlook.", es: "Inmersión total en un campus estadounidense en Norman (Oklahoma): clases en inglés, vida universitaria y apertura internacional." },
@@ -198,7 +201,7 @@ const SECTIONS = {
       org: "IAE Clermont Auvergne",
       logos: [{ src: "logos/iae.png", h: 26 }],
       title: { fr: "Licence Gestion, parcours Management International", en: "Bachelor’s in Management, International Management track", es: "Grado en Gestión, itinerario Management Internacional" },
-      text: { fr: "Formation en gestion d’entreprise à dimension internationale. Score IAE : 263.", en: "Business management degree with an international focus. IAE score: 263.", es: "Formación en gestión empresarial con dimensión internacional. Puntuación IAE: 263." }
+      text: { fr: "Formation en gestion d’entreprise à dimension internationale.<br>Score IAE : 263.", en: "Business management degree with an international focus.<br>IAE score: 263.", es: "Formación en gestión empresarial con dimensión internacional.<br>Puntuación IAE: 263." }
     },
     {
       date: { fr: "2023", en: "2023", es: "2023" },
@@ -212,13 +215,13 @@ const SECTIONS = {
   assoc: [
     {
       date: { fr: "2025 – 2026", en: "2025 – 2026", es: "2025 – 2026" },
-      org: "CS Pont-du-Château Basket",
+      org: "CS Pont-du-Château Basket", link: "https://cspontduchateau.fr",
       title: { fr: "Communication et événementiel associatif", en: "Club communication & events", es: "Comunicación y eventos asociativos" },
       text: { fr: "Community manager bénévole du club : je fais vivre la communication du CSP au quotidien et je porte des projets événementiels de A à Z.", en: "Volunteer community manager for the club: I run CSP’s day-to-day communication and lead event projects from start to finish.", es: "Community manager voluntaria del club: doy vida a la comunicación diaria del CSP y llevo proyectos de eventos de principio a fin." },
       points: {
-        fr: ["Gestion des réseaux sociaux du club (publications, interactions, statistiques)", "Création de visuels récurrents : Game Day, résultats du week-end, annonces d’événements", "Communication autour du lancement du nouveau site internet du club", "Communication interne et organisation d’évènements"],
-        en: ["Running the club’s social media (posts, engagement, analytics)", "Designing recurring visuals: Game Day, weekend results, event announcements", "Communication around the launch of the club’s new website", "Internal communication and event organisation"],
-        es: ["Gestión de las redes sociales del club (publicaciones, interacciones, estadísticas)", "Creación de visuales recurrentes: Game Day, resultados del fin de semana, anuncios de eventos", "Comunicación sobre el lanzamiento de la nueva web del club", "Comunicación interna y organización de eventos"]
+        fr: ["Gestion des réseaux sociaux du club (publications, interactions, statistiques)", "Création de visuels récurrents : Game Day, résultats du week-end, annonces d’événements", "Création du site internet du club, qui n’existait pas, pour lui donner de la visibilité (je n’en assure plus la mise à jour aujourd’hui)", "Communication interne et organisation d’évènements"],
+        en: ["Running the club’s social media (posts, engagement, analytics)", "Designing recurring visuals: Game Day, weekend results, event announcements", "Created the club’s website from scratch to give it more visibility (I no longer maintain it today)", "Internal communication and event organisation"],
+        es: ["Gestión de las redes sociales del club (publicaciones, interacciones, estadísticas)", "Creación de visuales recurrentes: Game Day, resultados del fin de semana, anuncios de eventos", "Creación de la web del club, que no existía, para darle visibilidad (hoy ya no me encargo de actualizarla)", "Comunicación interna y organización de eventos"]
       },
       skills: { fr: ["Community management", "Canva", "Communication interne"], en: ["Community management", "Canva", "Internal communication"], es: ["Community management", "Canva", "Comunicación interna"] },
       highlight: true,
@@ -334,7 +337,7 @@ const SECTIONS = {
         es: ["Recepción de los participantes", "Montaje de las actividades", "Animación de los seminarios", "Coordinación logística de los eventos"]
       },
       skills: { fr: ["Animation", "Aisance à l’oral", "Logistique"], en: ["Facilitation", "Public speaking", "Logistics"], es: ["Animación", "Expresión oral", "Logística"] },
-      media: [["seminaire-1.jpg", "p"], ["seminaire-2.jpg", "p"], ["seminaire-3.jpg", "p"]]
+      media: [["seminaire-1.jpg", "p"], ["seminaire-3.jpg", "p"], ["seminaire-2.jpg", "p"]]
     },
     {
       date: { fr: "Juil. – août 2026", en: "Jul. – Aug. 2026", es: "Jul. – ago. 2026" },

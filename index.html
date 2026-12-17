@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Allura&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5c">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -61,7 +61,6 @@
         </div>
         <div class="hero-visual">
           <div class="hero-photo"><img src="images/anais.jpg" alt="Anaïs Sourdeix"></div>
-          <div class="hero-circle"><img src="images/oklahoma-2.jpg" alt=""></div>
         </div>
       </div>
     </section>
@@ -150,7 +149,10 @@
           <p data-i18n="why.seekText"></p>
           <a href="#contact" class="btn btn-dark" data-i18n="why.cta"></a>
         </div>
-        <div class="seek-photo reveal"><img src="images/seminaire-1.jpg" alt=""></div>
+        <div class="seek-visual reveal">
+          <div class="seek-photo"><img src="images/cours.jpg" alt="" loading="lazy"></div>
+          <div class="seek-ring"><span>3–6</span><small data-i18n="seek.months"></small></div>
+        </div>
       </div>
     </section>
 
@@ -167,8 +169,16 @@
           </div>
         </div>
         <div class="contact-visual reveal">
-          <div class="contact-photo"><img src="images/joueuse-1.jpg" alt=""></div>
           <div class="contact-circle"><img src="images/anais.jpg" alt=""></div>
+          <svg class="doodle d-ball" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10v44M16 16c8 8 8 24 0 32M48 16c-8 8-8 24 0 32"/></svg>
+          <svg class="doodle d-plane" viewBox="0 0 64 64"><path d="M8 36 56 14 40 52l-9-13-23-3z"/><path d="m31 39 25-25"/><path d="M6 50c6-2 10-6 12-11" stroke-dasharray="2 5"/></svg>
+          <svg class="doodle d-book" viewBox="0 0 64 64"><path d="M32 18v32M10 16h14a8 8 0 0 1 8 8 8 8 0 0 1 8-8h14v30H40a8 8 0 0 0-8 6 8 8 0 0 0-8-6H10z"/></svg>
+          <svg class="doodle d-chart" viewBox="0 0 64 64"><path d="M10 54V10M10 54h44"/><path d="m16 44 10-10 8 6 16-18"/><path d="M42 22h8v8"/></svg>
+          <svg class="doodle d-hands" viewBox="0 0 64 64"><path d="M6 30 16 20l10 4 8-6 10 2 14 10"/><path d="m22 34 8 8a3 3 0 0 0 4-4m-6 8 4 4a3 3 0 0 0 4-4m-2-6 4 4a3 3 0 0 0 4-4L34 26l-6 4a4 4 0 0 1-5-6"/><path d="M6 30l8 10M58 30l-8 10"/></svg>
+          <svg class="doodle d-star" viewBox="0 0 64 64"><path d="M32 8c2 14 10 22 24 24-14 2-22 10-24 24-2-14-10-22-24-24 14-2 22-10 24-24z"/></svg>
+          <svg class="doodle d-heart" viewBox="0 0 64 64"><path d="M32 52S10 40 10 24a11 11 0 0 1 22-4 11 11 0 0 1 22 4c0 16-22 28-22 28z"/></svg>
+          <svg class="doodle d-mega" viewBox="0 0 64 64"><path d="M12 26v12h8l22 12V14L20 26z"/><path d="m20 38 4 14h6l-3-12"/><path d="M50 24c3 3 3 13 0 16M54 18c6 6 6 22 0 28"/></svg>
+          <svg class="doodle d-cal" viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="40" rx="4"/><path d="M10 26h44M22 8v10M42 8v10"/><path d="m24 40 6 6 12-12"/></svg>
         </div>
       </div>
       <p class="footer-note">© 2026 Anaïs Sourdeix · Clermont-Ferrand</p>
@@ -180,7 +190,7 @@
   <!-- Visionneuse photo / vidéo -->
   <div id="lightbox"><div class="lb-media"></div><button class="lb-close" aria-label="Fermer">×</button></div>
 
-  <script src="content.js?v=5c"></script>
-  <script src="script.js?v=5c"></script>
+  <script src="content.js?v=7"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

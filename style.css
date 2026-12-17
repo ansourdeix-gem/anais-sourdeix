@@ -341,3 +341,62 @@ body.ready .hero-text > *, body.ready .hero-visual { opacity: 1; transform: none
   .reason:nth-child(4), .reason:nth-child(5) { grid-column: span 3; }
   .reason.featured { grid-column: 1 / -1; }
 }
+
+/* =====================  V2.2  ===================== */
+/* Étiquettes cliquables (sites des structures) */
+.pill-link { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; transition: background .3s, color .3s, transform .4s var(--ease); }
+.pill-link svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .4s var(--ease); }
+.pill-link:hover { background: var(--accent); color: var(--white); border-color: var(--accent); transform: translateY(-2px); }
+.band.dark .pill-link:hover { background: var(--white); color: var(--bordeaux); }
+.pill-link:hover svg { transform: translate(2px, -2px); }
+
+/* Contact : photo ronde + petits dessins */
+.contact-visual { width: min(440px, 100%); aspect-ratio: 1; padding: 0; }
+.contact-circle { width: 52%; left: 24%; top: 24%; right: auto; bottom: auto; border: 0; outline: 6px solid rgba(244, 236, 228, .15); outline-offset: 8px; box-shadow: 0 30px 60px -25px rgba(0, 0, 0, .6); }
+.doodle { position: absolute; width: 15%; fill: none; stroke: var(--cream); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.doodle path, .doodle circle, .doodle rect { stroke-dasharray: 260; stroke-dashoffset: 260; transition: stroke-dashoffset 2.2s var(--ease); }
+.contact-visual.visible .doodle path, .contact-visual.visible .doodle circle, .contact-visual.visible .doodle rect { stroke-dashoffset: 0; }
+.d-plane path:last-child { stroke-dasharray: 2 5; stroke-dashoffset: 0; }
+.doodle { animation: floaty 6s ease-in-out infinite; }
+.d-ball  { left: 4%;  top: 6%;  width: 17%; animation-delay: -1s; }
+.d-plane { right: 2%; top: 2%;  width: 19%; animation-delay: -3s; }
+.d-book  { left: 0;   top: 42%; animation-delay: -2s; }
+.d-chart { right: 0;  top: 40%; animation-delay: -4s; }
+.d-hands { left: 8%;  bottom: 2%; width: 18%; animation-delay: -5s; }
+.d-star  { left: 40%; top: 0;   width: 10%; animation-delay: -2.5s; }
+.d-heart { right: 10%; bottom: 4%; width: 12%; animation-delay: -1.5s; }
+.d-mega  { left: 42%; bottom: -2%; width: 13%; animation-delay: -3.5s; }
+.d-cal   { right: 26%; top: 13%; width: 9%; opacity: .55; animation-delay: -.5s; }
+@keyframes floaty { 50% { transform: translateY(-8px) rotate(4deg); } }
+
+/* « Un stage de 3 à 6 mois » : illustration */
+.seek-visual { position: relative; width: min(440px, 100%); aspect-ratio: 1; justify-self: center; }
+.seek-ring { position: absolute; left: 50%; top: 50%; width: 46%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: var(--bordeaux); color: var(--white); display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 30px 60px -25px rgba(94, 22, 36, .7); outline: 1px dashed rgba(123, 30, 46, .45); outline-offset: 18px; }
+.seek-ring span { font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 3.4rem); line-height: 1; }
+.seek-ring small { font-family: var(--script); font-size: 1.9rem; line-height: 1; color: var(--cream); }
+.seek-card { position: absolute; background: var(--white); border-radius: 16px; padding: .9rem 1.1rem; display: flex; flex-direction: column; gap: .15rem; min-width: 46%; box-shadow: 0 20px 45px -22px rgba(94, 22, 36, .5); border: 1px solid var(--line); z-index: 2; animation: floaty 7s ease-in-out infinite; }
+.seek-card .ic { width: 38px; height: 38px; border-radius: 50%; background: var(--soft); display: grid; place-items: center; margin-bottom: .3rem; }
+.seek-card svg { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.seek-card b { font-family: var(--serif); font-weight: 400; font-size: 1.25rem; color: var(--ink); line-height: 1.1; }
+.seek-card small { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+.seek-card.c1 { left: 0; top: 4%; animation-delay: -2s; }
+.seek-card.c2 { right: 0; top: 38%; animation-delay: -4s; }
+.seek-card.c3 { left: 6%; bottom: 2%; animation-delay: -1s; }
+@media (max-width: 760px) {
+  .seek-visual { width: 100%; margin-top: 1rem; }
+  .seek-card { min-width: 0; padding: .7rem .9rem; }
+  .seek-card b { font-size: 1.05rem; }
+  .contact-visual { width: 92%; margin-top: 1rem; }
+}
+/* Illustration du stage : cercle à gauche, cartes empilées à droite */
+.seek-visual { aspect-ratio: auto; display: grid; grid-template-columns: .85fr 1.15fr; grid-template-rows: repeat(3, auto); gap: 1rem 1.6rem; align-items: center; }
+.seek-ring { position: relative; left: auto; top: auto; transform: none; width: 100%; grid-row: 1 / 4; }
+.seek-card { position: relative; left: auto !important; right: auto !important; top: auto !important; bottom: auto !important; min-width: 0; }
+.seek-card.c1 { margin-right: 12%; } .seek-card.c2 { margin-left: 12%; } .seek-card.c3 { margin-right: 6%; }
+@media (max-width: 760px) { .seek-visual { grid-template-columns: .8fr 1.2fr; gap: .7rem 1rem; } .seek-ring { outline-offset: 10px; } .seek-ring small { font-size: 1.5rem; } }
+/* « Un stage de 3 à 6 mois » : photo + cercle « 3–6 mois » */
+.seek-visual { display: block; position: relative; width: min(400px, 88%); aspect-ratio: auto; justify-self: center; }
+.seek-photo { border-radius: 24px; overflow: hidden; aspect-ratio: 895 / 1120; max-width: none; box-shadow: 0 40px 80px -40px rgba(94, 22, 36, .6); }
+.seek-photo img { width: 100%; height: 100%; object-fit: cover; }
+.seek-ring { position: absolute; grid-row: auto; width: 36%; left: -14%; bottom: 8%; top: auto; transform: none; border: 6px solid var(--soft); outline: 1px dashed rgba(123, 30, 46, .45); outline-offset: 10px; }
+@media (max-width: 760px) { .seek-visual { width: 78%; margin: 1.5rem 0 0 14%; } .seek-ring { width: 40%; left: -18%; } }

@@ -21,11 +21,11 @@
     }
     return `<figure class="tile" style="${style}" data-img="${src}"><img src="${src}" alt="" loading="lazy"></figure>`;
   }
-  function collage(media, label) {
+  function collage(media, label, link) {
     if (!media || !media.length) return "";
     const ws = WEIGHTS[media.length] || media.map(() => 1);
     const single = media.length === 1 ? (ratio(media[0][0]) < 1 ? "single-p" : "single-l") : "";
-    return `<div class="collage-wrap"><div class="collage ${single}">${media.map(([f], i) => tile(f, ws[i])).join("")}</div>${label ? `<span class="pill">${label}</span>` : ""}</div>`;
+    return `<div class="collage-wrap"><div class="collage ${single}">${media.map(([f], i) => tile(f, ws[i])).join("")}</div>${label ? (link ? `<a class="pill pill-link" href="${link}" target="_blank" rel="noopener" title="${t("ui.visit")}">${label}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>` : `<span class="pill">${label}</span>`) : ""}</div>`;
   }
   function strip(media, label) {
     return `<div class="strip">${media.map(([f]) => {
@@ -53,7 +53,7 @@
 
     if (item.media) {
       return `<article class="entry feat ${n % 2 ? "reverse" : ""} ${item.highlight ? "highlight" : ""} reveal">
-          <div class="feat-media">${collage(item.media, item.org.split(" — ")[0])}</div>
+          <div class="feat-media">${collage(item.media, item.org.split(" — ")[0], item.link)}</div>
           <div class="feat-text">${head}${points(item.points, "ui.missions")}${skills(item.skills)}</div>
         </article>${projects}`;
     }
