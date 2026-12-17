@@ -38,6 +38,7 @@ const TEXT = {
     "contact.email": "E-mail", "contact.phone": "Téléphone", "contact.cv": "CV", "contact.cvLink": "Télécharger (PDF)",
     "ui.project": "Projet", "ui.next": "Page suivante", "ui.backHome": "Retour à l’accueil",
     "ui.discover": "Découvrir", "ui.video": "Vidéo", "ui.swipe": "Faites glisser →",
+    "nav.about": "À propos", "nav.contact": "Contact", "about.title": "À propos <em>de moi</em>", "ui.top": "Haut de page", "ui.projects": "Projets <em>phares</em>", "ui.also": "Et aussi", "ui.menu": "Menu",
     "ui.missions": "Missions", "ui.keypoints": "Points clés", "ui.skills": "Compétences mobilisées"
   },
 
@@ -74,6 +75,7 @@ const TEXT = {
     "contact.email": "Email", "contact.phone": "Phone", "contact.cv": "CV", "contact.cvLink": "Download (PDF)",
     "ui.project": "Project", "ui.next": "Next page", "ui.backHome": "Back to home",
     "ui.discover": "Discover", "ui.video": "Video", "ui.swipe": "Swipe →",
+    "nav.about": "About", "nav.contact": "Contact", "about.title": "Get to <em>know me</em>", "ui.top": "Back to top", "ui.projects": "Key <em>projects</em>", "ui.also": "Also", "ui.menu": "Menu",
     "ui.missions": "Responsibilities", "ui.keypoints": "Key points", "ui.skills": "Skills used"
   },
 
@@ -110,6 +112,7 @@ const TEXT = {
     "contact.email": "Correo", "contact.phone": "Teléfono", "contact.cv": "CV", "contact.cvLink": "Descargar (PDF)",
     "ui.project": "Proyecto", "ui.next": "Página siguiente", "ui.backHome": "Volver al inicio",
     "ui.discover": "Descubrir", "ui.video": "Vídeo", "ui.swipe": "Desliza →",
+    "nav.about": "Sobre mí", "nav.contact": "Contacto", "about.title": "Sobre <em>mí</em>", "ui.top": "Volver arriba", "ui.projects": "Proyectos <em>destacados</em>", "ui.also": "Y también", "ui.menu": "Menú",
     "ui.missions": "Misiones", "ui.keypoints": "Puntos clave", "ui.skills": "Competencias aplicadas"
   }
 };
