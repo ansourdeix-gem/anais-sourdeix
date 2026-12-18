@@ -201,7 +201,7 @@ const SECTIONS = {
       org: "IAE Clermont Auvergne",
       logos: [{ src: "logos/iae.png", h: 26 }],
       title: { fr: "Licence Gestion, parcours Management International", en: "Bachelor’s in Management, International Management track", es: "Grado en Gestión, itinerario Management Internacional" },
-      text: { fr: "Formation en gestion d’entreprise à dimension internationale.<br>Score IAE : 263.", en: "Business management degree with an international focus.<br>IAE score: 263.", es: "Formación en gestión empresarial con dimensión internacional.<br>Puntuación IAE: 263." }
+      text: { fr: "Formation en gestion d’entreprise à dimension internationale.<br>Obtenue avec la mention Bien.<br>Score IAE : 263.", en: "Business management degree with an international focus.<br>Awarded with honours (mention Bien).<br>IAE score: 263.", es: "Formación en gestión empresarial con dimensión internacional.<br>Obtenido con la mención Notable (Bien).<br>Puntuación IAE: 263." }
     },
     {
       date: { fr: "2023", en: "2023", es: "2023" },
@@ -217,11 +217,11 @@ const SECTIONS = {
       date: { fr: "2025 – 2026", en: "2025 – 2026", es: "2025 – 2026" },
       org: "CS Pont-du-Château Basket", link: "https://cspontduchateau.fr",
       title: { fr: "Communication et événementiel associatif", en: "Club communication & events", es: "Comunicación y eventos asociativos" },
-      text: { fr: "Community manager bénévole du club : je fais vivre la communication du CSP au quotidien et je porte des projets événementiels de A à Z.", en: "Volunteer community manager for the club: I run CSP’s day-to-day communication and lead event projects from start to finish.", es: "Community manager voluntaria del club: doy vida a la comunicación diaria del CSP y llevo proyectos de eventos de principio a fin." },
+      text: { fr: "Community manager bénévole du club : j’ai fait vivre la communication du CSP au quotidien et j’ai porté des projets événementiels de A à Z.", en: "Volunteer community manager for the club: I ran CSP’s day-to-day communication and led event projects from start to finish.", es: "Community manager voluntaria del club: di vida a la comunicación diaria del CSP y llevé proyectos de eventos de principio a fin." },
       points: {
-        fr: ["Gestion des réseaux sociaux du club (publications, interactions, statistiques)", "Création de visuels récurrents : Game Day, résultats du week-end, annonces d’événements", "Création du site internet du club, qui n’existait pas, pour lui donner de la visibilité (je n’en assure plus la mise à jour aujourd’hui)", "Communication interne et organisation d’évènements"],
-        en: ["Running the club’s social media (posts, engagement, analytics)", "Designing recurring visuals: Game Day, weekend results, event announcements", "Created the club’s website from scratch to give it more visibility (I no longer maintain it today)", "Internal communication and event organisation"],
-        es: ["Gestión de las redes sociales del club (publicaciones, interacciones, estadísticas)", "Creación de visuales recurrentes: Game Day, resultados del fin de semana, anuncios de eventos", "Creación de la web del club, que no existía, para darle visibilidad (hoy ya no me encargo de actualizarla)", "Comunicación interna y organización de eventos"]
+        fr: ["Gestion des réseaux sociaux du club (publications, interactions, statistiques)", "Création de visuels : planning des rencontres, résultats du week-end, annonces d’événements", "Création du site internet du club pour lui donner de la visibilité (je n’en assure plus la mise à jour aujourd’hui)", "Communication interne et organisation d’évènements"],
+        en: ["Running the club’s social media (posts, engagement, analytics)", "Designing visuals: match schedules, weekend results, event announcements", "Created the club’s website to give it more visibility (I no longer maintain it today)", "Internal communication and event organisation"],
+        es: ["Gestión de las redes sociales del club (publicaciones, interacciones, estadísticas)", "Creación de visuales: calendario de partidos, resultados del fin de semana, anuncios de eventos", "Creación de la web del club para darle visibilidad (hoy ya no me encargo de actualizarla)", "Comunicación interna y organización de eventos"]
       },
       skills: { fr: ["Community management", "Canva", "Communication interne"], en: ["Community management", "Canva", "Internal communication"], es: ["Community management", "Canva", "Comunicación interna"] },
       highlight: true,
@@ -232,19 +232,19 @@ const SECTIONS = {
           en: ["Advent calendar launch", "A holiday-season campaign to bring the club to life and raise funds."],
           es: ["Lanzamiento de calendarios de Adviento", "Una campaña de fin de año para dar vida al club durante las fiestas y generar ingresos."],
           points: {
-            fr: ["3 modèles au choix aux couleurs du CSP, vendus 15 €", "Campagne de précommandes sur les réseaux sociaux", "Un exemplaire gagnant avec un bon d’achat de 80 € pour booster les ventes", "Stand de vente lors des événements du club"],
-            en: ["3 designs to choose from in CSP colours, sold at €15", "Pre-order campaign on social media", "One winning calendar with an €80 voucher to boost sales", "Sales stand at club events"],
-            es: ["3 modelos a elegir con los colores del CSP, a 15 €", "Campaña de reservas en redes sociales", "Un calendario ganador con un vale de 80 € para impulsar las ventas", "Puesto de venta en los eventos del club"]
+            fr: ["Création de 3 modèles au choix aux couleurs du CSP, vendus 15 € : estimation des quantités produites, contact des fournisseurs, choix du design et du contenu, estimation des coûts et fixation du prix", "Campagne de communication et de précommandes sur les réseaux sociaux", "Un exemplaire gagnant avec un bon d’achat de 80 € pour booster les ventes", "Stand de vente lors des événements du club"],
+            en: ["Created 3 designs in CSP colours, sold at €15: estimating quantities, contacting suppliers, choosing the design and contents, estimating costs and setting the price", "Communication and pre-order campaign on social media", "One winning calendar with an €80 voucher to boost sales", "Sales stand at club events"],
+            es: ["Creación de 3 modelos con los colores del CSP, a 15 €: estimación de cantidades, contacto con proveedores, elección del diseño y del contenido, estimación de costes y fijación del precio", "Campaña de comunicación y de reservas en redes sociales", "Un calendario ganador con un vale de 80 € para impulsar las ventas", "Puesto de venta en los eventos del club"]
           },
           skills: { fr: ["Gestion de projet", "Vente", "Communication"], en: ["Project management", "Sales", "Communication"], es: ["Gestión de proyectos", "Venta", "Comunicación"] } },
         { media: [["tournoi-1.jpg", "p"], ["tournoi-2.jpg", "p"], ["tournoi-3.jpg", "p"], ["tournoi-4.jpg", "p"]],
-          fr: ["Tournoi de fin de saison sur 3 jours", "L’événement qui clôture la saison : trois jours de compétition pour toutes les catégories jeunes du club."],
-          en: ["3-day end-of-season tournament", "The event that closes the season: three days of competition for all of the club’s youth categories."],
-          es: ["Torneo de fin de temporada de 3 días", "El evento que cierra la temporada: tres días de competición para todas las categorías juveniles del club."],
+          fr: ["Tournoi de fin de saison sur 3 jours", "Participation à l’organisation de l’événement qui clôture la saison : trois jours de compétition pour toutes les catégories jeunes."],
+          en: ["3-day end-of-season tournament", "Helped organise the event that closes the season: three days of competition for all youth categories."],
+          es: ["Torneo de fin de temporada de 3 días", "Participación en la organización del evento que cierra la temporada: tres días de competición para todas las categorías juveniles."],
           points: {
-            fr: ["3 jours de compétition, des U9 aux U18, filles et garçons", "Planning des rencontres et inscriptions des équipes (QR code)", "Buvette et restauration sur place avec des produits locaux", "Remise des trophées et des médailles"],
-            en: ["3 days of competition, from U9 to U18, girls and boys", "Match scheduling and team registration (QR code)", "On-site refreshments and food with local products", "Trophy and medal ceremony"],
-            es: ["3 días de competición, de U9 a U18, chicas y chicos", "Calendario de partidos e inscripción de equipos (código QR)", "Bar y comida en el lugar con productos locales", "Entrega de trofeos y medallas"]
+            fr: ["Planification de 3 jours de compétition, des U9 aux U18, filles et garçons", "Planning des rencontres et inscriptions des équipes (QR code)", "Communication interne et externe (réseaux sociaux, e-mailing, affiches) pour booster les inscriptions", "Sur place pendant l’événement : installation des lieux, buvette et restauration avec des produits locaux, remise des trophées et des médailles…"],
+            en: ["Planned 3 days of competition, from U9 to U18, girls and boys", "Match scheduling and team registration (QR code)", "Internal and external communication (social media, emailing, posters) to boost registrations", "On site during the event: venue set-up, refreshments and food with local products, trophy and medal ceremony…"],
+            es: ["Planificación de 3 días de competición, de U9 a U18, chicas y chicos", "Calendario de partidos e inscripción de equipos (código QR)", "Comunicación interna y externa (redes sociales, e-mailing, carteles) para impulsar las inscripciones", "Presente durante el evento: montaje del lugar, bar y comida con productos locales, entrega de trofeos y medallas…"]
           },
           skills: { fr: ["Logistique", "Coordination d’équipe", "Gestion du stress"], en: ["Logistics", "Team coordination", "Stress management"], es: ["Logística", "Coordinación de equipos", "Gestión del estrés"] } }
       ]
@@ -255,9 +255,9 @@ const SECTIONS = {
       title: { fr: "Ambassadrice des étudiants internationaux", en: "International Student Ambassador", es: "Embajadora de estudiantes internacionales" },
       text: { fr: "Un rôle de lien entre l’université et les étudiants venus du monde entier.", en: "A bridge between the university and students from all over the world.", es: "Un papel de enlace entre la universidad y estudiantes de todo el mundo." },
       points: {
-        fr: ["Accompagnement des étudiants internationaux à leur arrivée", "Animation de réunions et organisation d’évènements", "Réalisation de capsules vidéo", "Présence sur divers forums d’orientation"],
-        en: ["Supporting international students on arrival", "Leading meetings and organising events", "Producing short videos", "Representing the university at education fairs"],
-        es: ["Acompañamiento de estudiantes internacionales a su llegada", "Animación de reuniones y organización de eventos", "Realización de cápsulas de vídeo", "Presencia en ferias de orientación"]
+        fr: ["Accompagnement des étudiants internationaux avant leur départ à l’étranger", "Animation de réunions et organisation d’évènements", "Réalisation de capsules vidéo destinées aux étudiants entrants", "Présence sur divers forums d’orientation pour présenter les parcours internationaux aux futurs étudiants"],
+        en: ["Supporting students before they leave to study abroad", "Leading meetings and organising events", "Producing short videos for incoming students", "Presenting international programmes to future students at education fairs"],
+        es: ["Acompañamiento de estudiantes internacionales antes de su salida al extranjero", "Animación de reuniones y organización de eventos", "Realización de cápsulas de vídeo para los estudiantes entrantes", "Presencia en ferias de orientación para presentar los itinerarios internacionales a los futuros estudiantes"]
       },
       skills: { fr: ["Anglais", "Prise de parole", "Interculturel"], en: ["English", "Public speaking", "Intercultural"], es: ["Inglés", "Hablar en público", "Interculturalidad"] },
       media: [["ambassadrice-video.mp4", "p"], ["ambassadrice-1.jpg", "p"]]
@@ -266,7 +266,7 @@ const SECTIONS = {
       date: { fr: "2020–21 · 2022–23 · 2025–26", en: "2020–21 · 2022–23 · 2025–26", es: "2020–21 · 2022–23 · 2025–26" },
       org: "Basket",
       title: { fr: "Encadrement de jeunes basketteurs", en: "Coaching young basketball players", es: "Entrenadora de jóvenes jugadores" },
-      text: { fr: "Entraînement des équipes U9 et U11 : pédagogie, patience et partage de la passion du jeu.", en: "Coaching U9 and U11 teams: teaching, patience and sharing a love of the game.", es: "Entrenamiento de los equipos U9 y U11: pedagogía, paciencia y pasión compartida por el juego." },
+      text: { fr: "Entraînement des équipes U9 et U11 : pédagogie, patience et partage de la passion et des valeurs du sport.", en: "Coaching U9 and U11 teams: teaching, patience and sharing a passion for sport and its values.", es: "Entrenamiento de los equipos U9 y U11: pedagogía, paciencia y transmisión de la pasión y los valores del deporte." },
       skills: { fr: ["Pédagogie", "Leadership", "Patience"], en: ["Teaching", "Leadership", "Patience"], es: ["Pedagogía", "Liderazgo", "Paciencia"] },
       media: [["coach-1.jpg", "p"], ["coach-2.jpg", "p"]]
     },
@@ -298,9 +298,9 @@ const SECTIONS = {
           en: ["Mascot night", "A special evening bringing together mascots from clubs across the region around a home game."],
           es: ["Noche de mascotas", "Una noche especial que reunió a las mascotas de clubes de la región en torno a un partido en casa."],
           points: {
-            fr: ["Démarchage des clubs pour réunir leurs mascottes", "Plus de dix mascottes réunies sur le terrain", "Organisation de l’accueil et du déroulé autour du match", "Animation devant le public des tribunes"],
-            en: ["Reached out to clubs to bring their mascots together", "More than ten mascots gathered on the court", "Organised the welcome and running order around the game", "Entertainment in front of the crowd"],
-            es: ["Contacto con los clubes para reunir a sus mascotas", "Más de diez mascotas reunidas en la pista", "Organización de la acogida y del desarrollo en torno al partido", "Animación frente al público"]
+            fr: ["Démarchage des clubs pour réunir leurs mascottes", "Plus de dix mascottes réunies sur le terrain", "Organisation de l’accueil et du déroulé autour du match", "Animation auprès du public, dans les tribunes comme dans le hall"],
+            en: ["Reached out to clubs to bring their mascots together", "More than ten mascots gathered on the court", "Organised the welcome and running order around the game", "Entertaining the public, both in the stands and in the hall"],
+            es: ["Contacto con los clubes para reunir a sus mascotas", "Más de diez mascotas reunidas en la pista", "Organización de la acogida y del desarrollo en torno al partido", "Animación para el público, tanto en las gradas como en el vestíbulo"]
           },
           skills: { fr: ["Prospection", "Relationnel", "Événementiel"], en: ["Outreach", "Relationship building", "Event management"], es: ["Prospección", "Relaciones", "Eventos"] } },
         { media: [["playoffs-1.jpg", "p"], ["playoffs-video.mp4", "p"]],
@@ -319,9 +319,9 @@ const SECTIONS = {
           en: ["Away trip to Cherbourg", "Travelled with the team to Cherbourg for communication assignments around the match."],
           es: ["Desplazamiento a Cherburgo", "Viaje con el equipo a Cherburgo para tareas de comunicación en torno al partido."],
           points: {
-            fr: ["Suivi de l’équipe en déplacement", "Couverture du match pour la communication du club"],
-            en: ["Followed the team on the road", "Covered the match for the club’s communication"],
-            es: ["Seguimiento del equipo fuera de casa", "Cobertura del partido para la comunicación del club"]
+            fr: ["Suivi de l’équipe en déplacement", "Couverture photo du match pour la communication du club"],
+            en: ["Followed the team on the road", "Photo coverage of the match for the club’s communication"],
+            es: ["Seguimiento del equipo fuera de casa", "Cobertura fotográfica del partido para la comunicación del club"]
           } }
       ]
     },
@@ -391,26 +391,26 @@ const STATS = [
 const REASONS = {
   fr: [
     ["Une vraie aisance relationnelle", "Mes différentes expériences m’ont permis de devenir à l’aise avec tous types de publics et de créer du lien, que ce soit dans les secteurs associatif et événementiel, ou encore dans la grande distribution, le domaine bancaire ou la restauration rapide."],
-    ["Un profil tourné vers l’international", "En témoignent un semestre à l’University of Oklahoma, un anglais certifié (TOEIC 980), l’espagnol de niveau C1 et un rôle d’ambassadrice auprès des étudiants internationaux."],
+    ["Un profil tourné vers l’international", "En témoignent un semestre à l’University of Oklahoma, un anglais certifié (TOEIC 980), un espagnol de niveau C1 et un rôle d’ambassadrice auprès des étudiants internationaux."],
     ["Des projets menés de A à Z", "Soirée mascottes, fanzone des playoffs, tournoi sportif sur trois jours, calendriers de l’Avent : je sais transformer une idée en un événement réussi, de la logistique à la communication. Je sais gérer mon stress et mettre mon dynamisme au profit de la réalisation de mes projets."],
-    ["Un fort esprit d’équipe", "Mes nombreuses saisons de basket en tant que joueuse, mes quelques saisons en tant que coach et ma distinction d’« équipière du mois » montrent que je m’épanouis au sein d’un collectif et que je donne le meilleur de moi-même."],
-    ["Une communicante polyvalente", "Réseaux sociaux, supports visuels sur Canva, capsules vidéo, outils bureautiques (Word, Excel, PowerPoint) et IA générative : je suis opérationnelle rapidement sur les missions de communication et de marketing."],
+    ["Un fort esprit d’équipe", "Mes nombreuses saisons de basket en tant que joueuse, mes quelques saisons en tant que coach et ma distinction d’« équipière du mois » montrent que je m’épanouis au sein d’un collectif et que je donne le meilleur de moi-même. C’est aussi grâce à la collaboration que tous les projets cités plus haut ont pu voir le jour."],
+    ["Une communicante polyvalente", "Réseaux sociaux, supports visuels sur Canva, capsules vidéo, outils bureautiques et IA générative : je suis opérationnelle rapidement sur les missions de communication et de marketing."],
     ["La curiosité et l’envie d’apprendre", "Curieuse de nature, j’aime découvrir de nouveaux environnements et relever de nouveaux défis. Je cherche un stage pour développer mes compétences sur le terrain et apprendre auprès de professionnels expérimentés. Je le vois comme une préparation à une future alternance… peut-être auprès de vous ?"]
   ],
   en: [
     ["Genuine people skills", "My different experiences have made me comfortable with all kinds of people and good at building relationships, whether in volunteering and events, or in retail, banking and fast food."],
     ["An international mindset", "As shown by a semester at the University of Oklahoma, certified English (TOEIC 980), C1-level Spanish and an ambassador role for international students."],
     ["Projects delivered end to end", "Mascot night, playoff fan zone, a three-day sports tournament, Advent calendars: I know how to turn an idea into a successful event, from logistics to communication. I can manage stress and channel my energy into making my projects happen."],
-    ["Strong team spirit", "My many seasons as a basketball player, a few seasons as a coach and my “Employee of the Month” award show that I thrive as part of a team and give my very best."],
-    ["A versatile communicator", "Social media, Canva designs, short videos, office tools (Word, Excel, PowerPoint) and generative AI: I can quickly take on communication and marketing tasks."],
+    ["Strong team spirit", "My many seasons as a basketball player, a few seasons as a coach and my “Employee of the Month” award show that I thrive as part of a team and give my very best. All the projects mentioned above were also made possible through collaboration."],
+    ["A versatile communicator", "Social media, Canva designs, short videos, office tools and generative AI: I can quickly take on communication and marketing tasks."],
     ["Curiosity and eagerness to learn", "Curious by nature, I love discovering new environments and taking on new challenges. I’m looking for an internship to build my skills in the field and learn from experienced professionals. I see it as preparation for a future work-study contract… perhaps with you?"]
   ],
   es: [
     ["Facilidad para las relaciones", "Mis diferentes experiencias me han permitido sentirme cómoda con todo tipo de público y crear vínculos, ya sea en el ámbito asociativo y de eventos, o en la gran distribución, la banca o la restauración rápida."],
     ["Un perfil orientado a lo internacional", "Como lo demuestran un semestre en la University of Oklahoma, inglés certificado (TOEIC 980), español de nivel C1 y un papel de embajadora de estudiantes internacionales."],
     ["Proyectos llevados de principio a fin", "Noche de mascotas, fan zone de los playoffs, torneo deportivo de tres días, calendarios de Adviento: sé convertir una idea en un evento exitoso, de la logística a la comunicación. Sé gestionar el estrés y poner mi dinamismo al servicio de mis proyectos."],
-    ["Un fuerte espíritu de equipo", "Mis numerosas temporadas como jugadora de baloncesto, algunas temporadas como entrenadora y mi distinción de «empleada del mes» demuestran que me realizo dentro de un equipo y doy lo mejor de mí."],
-    ["Una comunicadora polivalente", "Redes sociales, soportes visuales en Canva, cápsulas de vídeo, ofimática (Word, Excel, PowerPoint) e IA generativa: soy operativa rápidamente en tareas de comunicación y marketing."],
+    ["Un fuerte espíritu de equipo", "Mis numerosas temporadas como jugadora de baloncesto, algunas temporadas como entrenadora y mi distinción de «empleada del mes» demuestran que me realizo dentro de un equipo y doy lo mejor de mí. Todos los proyectos citados arriba también fueron posibles gracias a la colaboración."],
+    ["Una comunicadora polivalente", "Redes sociales, soportes visuales en Canva, cápsulas de vídeo, ofimática e IA generativa: soy operativa rápidamente en tareas de comunicación y marketing."],
     ["La curiosidad y las ganas de aprender", "Curiosa por naturaleza, me encanta descubrir nuevos entornos y asumir nuevos retos. Busco unas prácticas para desarrollar mis competencias sobre el terreno y aprender de profesionales con experiencia. Lo veo como una preparación para un futuro contrato de alternancia… ¿quizás con vosotros?"]
   ]
 };
